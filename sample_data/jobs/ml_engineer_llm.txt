@@ -1,0 +1,21 @@
+Machine Learning Engineer - LLM & RAG
+Company: FinEdge (fintech)
+Location: Bangalore (Remote friendly - remote)
+Salary: 25 - 40 LPA
+
+About the role
+Build LLM-powered assistants for customer support and credit underwriting.
+
+Responsibilities
+- Build retrieval-augmented generation (RAG) pipelines and evaluation sets
+- Fine-tune and deploy NLP models
+- Productionize models with MLOps best practices
+
+Requirements
+- 3+ years in machine learning / NLP
+- Python, PyTorch, LLM, RAG, NLP
+- Docker and a cloud platform (AWS or GCP)
+
+Nice to have
+- Spark
+- Kubernetes

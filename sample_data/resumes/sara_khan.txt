@@ -1,0 +1,27 @@
+Sara Khan
+DevOps / Cloud Engineer
+sara.khan@example.com | +91 97000 55667 | Hyderabad
+Location: Hyderabad
+Notice period: 15 days
+
+Summary
+Cloud engineer with 5 years of experience automating infrastructure on AWS and Azure.
+
+Experience
+DevOps Engineer at CloudNine Systems (2020 - Present)
+- Managed 40+ Kubernetes clusters (EKS, AKS) with Terraform and Helm.
+- Built CI/CD pipelines with Jenkins and GitLab CI; reduced deploy time from 1 hour to 8 minutes.
+- Python and Bash tooling for cost monitoring; saved 25% AWS spend.
+
+Systems Engineer at InfoServe (2019 - 2020)
+- Linux administration, monitoring with Prometheus and Grafana.
+
+Skills
+AWS, Azure, Kubernetes, Docker, Terraform, CI/CD, Jenkins, Linux, Python, Prometheus, Grafana, Git
+
+Certifications
+AWS Certified Solutions Architect - Associate
+Certified Kubernetes Administrator (CKA)
+
+Education
+B.Tech Electronics, JNTU Hyderabad (2019)

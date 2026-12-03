@@ -1,0 +1,17 @@
+Cloud DevOps Engineer
+Company: LearnLoop (edtech)
+Location: Hyderabad (Onsite)
+Salary: 20 - 32 LPA
+
+Responsibilities
+- Run our Kubernetes platform on AWS
+- Automate infrastructure with Terraform; own CI/CD pipelines
+
+Requirements
+- 4+ years DevOps / SRE experience
+- AWS, Kubernetes, Docker, Terraform, CI/CD, Linux
+- Python or Bash scripting
+
+Nice to have
+- Azure
+- Prometheus

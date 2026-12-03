@@ -1,0 +1,22 @@
+Vikram Singh
+Java Backend Developer
+vikram.singh@example.com | +91 96000 77889 | Bangalore
+Location: Bangalore
+Notice period: 90 days
+
+Summary
+Java developer with 8 years of experience in banking platforms.
+
+Experience
+Lead Engineer at BankCore (2019 - Present)
+- Spring Boot microservices for core banking; Kafka for event streaming; Oracle and PostgreSQL.
+- Led a team of 6; owned system design for the payments gateway.
+
+Software Engineer at TechServe (2016 - 2019)
+- Java 8, Spring, REST APIs, MySQL; unit testing with JUnit.
+
+Skills
+Java, Spring Boot, Microservices, Kafka, PostgreSQL, SQL, REST APIs, System Design, Docker, Leadership
+
+Education
+B.Tech Computer Science, NIT Trichy (2016)

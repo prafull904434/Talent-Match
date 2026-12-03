@@ -1,0 +1,20 @@
+Frontend Engineer (React)
+Company: LearnLoop (edtech)
+Location: Remote
+Salary: 15 - 24 LPA
+
+About the role
+Craft delightful learning experiences for millions of students.
+
+Responsibilities
+- Build accessible, fast UIs in React and Next.js
+- Work with designers in Figma to ship our design system
+
+Requirements
+- 2+ years of frontend experience
+- React, TypeScript, Next.js, HTML, CSS
+- Testing and Git
+
+Nice to have
+- GraphQL
+- Tailwind

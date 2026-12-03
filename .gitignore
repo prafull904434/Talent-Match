@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.db
+.model_cache/
+node_modules/
+frontend/dist/
+PROJECT_API_WALKTHROUGH.md
+PROJECT_CONTEXT.md
+PROJECT_EXPLAINED_HINGLISH.md

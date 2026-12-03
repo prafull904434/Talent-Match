@@ -1,0 +1,23 @@
+Senior Python Backend Engineer
+Company: FinEdge (fintech)
+Location: Pune (Hybrid)
+Salary: 30 - 45 LPA
+
+About the role
+Build the lending and payments backbone used by 5 million customers.
+
+Responsibilities
+- Design and build high-throughput APIs for loan origination and payments
+- Own services end to end: design, testing, deployment, monitoring
+- Mentor engineers and drive system design reviews
+
+Requirements
+- 5+ years of backend development experience
+- Strong Python with FastAPI or Django
+- PostgreSQL, Kafka, Docker, Kubernetes
+- AWS experience
+
+Nice to have
+- Go
+- Fintech or payments domain experience
+- Terraform

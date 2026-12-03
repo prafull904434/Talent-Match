@@ -1,0 +1,12 @@
+LearnLoop is an edtech startup with 80 employees helping students learn coding. We are remote-first with a hub in Hyderabad.
+
+Tech stack
+React, Next.js, TypeScript, Node.js, GraphQL, AWS, Kubernetes, Terraform
+
+Culture
+Remote-first, work-life balance, collaborative, customer-first. Async communication and no-meeting Wednesdays.
+
+Benefits
+- Home office allowance
+- Unlimited leave policy
+- Annual team retreat

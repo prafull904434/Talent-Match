@@ -1,0 +1,14 @@
+FinEdge is a fintech company building digital lending and payments for India. 450 employees across Pune and Bangalore.
+We are hybrid-first with 2 office days a week.
+
+Tech stack
+Python, FastAPI, Go, PostgreSQL, Kafka, AWS, Kubernetes, Terraform, PyTorch, LLM
+
+Culture
+Ownership, transparency and learning. Engineers ship to production in their first week. Mentorship programme for every new joiner.
+
+Benefits
+- Health insurance for family
+- ESOPs
+- Learning budget of 50k per year
+- Flexible hours

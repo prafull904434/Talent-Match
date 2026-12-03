@@ -1,0 +1,24 @@
+Neha Iyer
+Data Scientist - NLP & LLM applications
+neha.iyer@example.com | +91 99000 22334 | Bangalore
+Location: Bangalore
+Immediate joiner
+
+Summary
+Data scientist with 4 years of experience in NLP, recommendation systems and LLM-based retrieval (RAG).
+
+Experience
+Data Scientist at HealthMate (2022 - Present)
+- Built a RAG assistant over clinical guidelines using embeddings, vector search and LLMs; reduced support tickets 30%.
+- Fine-tuned transformer models in PyTorch for medical entity extraction.
+- Deployed models with Docker and FastAPI on GCP; tracked experiments with MLflow (MLOps).
+
+Junior Data Scientist at RetailIQ (2020 - 2022)
+- Product recommendation models with scikit-learn and Spark; A/B tested uplift of 8%.
+- SQL and pandas pipelines feeding Tableau dashboards.
+
+Skills
+Python, PyTorch, scikit-learn, NLP, LLM, RAG, Machine Learning, Deep Learning, SQL, Spark, pandas, Docker, GCP, FastAPI, MLOps
+
+Education
+M.Sc. Statistics, University of Hyderabad (2020)

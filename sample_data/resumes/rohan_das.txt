@@ -1,0 +1,22 @@
+Rohan Das
+Frontend Developer
+rohan.das@example.com | +91 98111 44556 | Kolkata
+Location: Kolkata
+Notice period: 60 days
+
+Summary
+Frontend developer with 3 years of experience building React and TypeScript web apps.
+
+Experience
+Frontend Developer at EduSpark (2022 - Present)
+- Built a learning dashboard in React, Next.js and TypeScript used by 200k students (edtech).
+- Implemented design system with Tailwind CSS and Figma handoff; improved Lighthouse score to 95.
+
+Web Developer Intern at PixelCraft (2021 - 2022)
+- HTML, CSS, JavaScript landing pages; REST API integration.
+
+Skills
+JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind, REST APIs, Git, Figma, Testing (Jest)
+
+Education
+B.E. Information Technology, Jadavpur University (2021)

@@ -1,0 +1,24 @@
+Aarav Mehta
+Senior Backend Engineer | Fintech
+aarav.mehta@example.com | +91 98200 11223 | Pune
+Location: Pune
+Notice period: 30 days
+
+Summary
+Backend engineer with 6 years of experience building payment and lending platforms in Python and Go.
+
+Experience
+Senior Backend Engineer at PayQuick (2021 - Present)
+- Built a loan disbursal service in Python/FastAPI handling 2M requests/day on AWS (EKS).
+- Designed event-driven reconciliation with Kafka and PostgreSQL; cut settlement time by 40%.
+- Mentoring 3 junior engineers; led migration from monolith to microservices.
+
+Backend Engineer at ShopKart (2018 - 2021)
+- Developed order APIs with Django REST framework and Redis caching.
+- Containerized services with Docker; CI/CD with GitHub Actions.
+
+Skills
+Python, Go, FastAPI, Django, PostgreSQL, Redis, Kafka, Docker, Kubernetes, AWS, REST APIs, Microservices, System Design
+
+Education
+B.Tech in Computer Science, COEP Pune (2018)
